@@ -56,6 +56,11 @@ These are the original researchers' numbers, re-typed into CSV for easier use. N
 - Country rows are sorted alphabetically, not by height. The region file lists the world first, then the regions in the order NCD-RisC gives them.
 - Found a typo against the original table? Open an issue with the table and row.
 
-## License
+## License and terms of the sources
 
-The numbers belong to their original publishers; cite them when you reuse the data, and check each source's own terms. The CSV layout and this README are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit "Heights Compared (heightscompared.com)".
+- **NCD-RisC** (country, region and birth-year files): both papers are open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Lancet 2020: [PMC7658740](https://pmc.ncbi.nlm.nih.gov/articles/PMC7658740/); eLife 2016: [PMC4961475](https://pmc.ncbi.nlm.nih.gov/articles/PMC4961475/)). Cite the paper and NCD-RisC when you reuse these numbers.
+- **CDC / NCHS** (US percentiles, growth chart LMS): works of the US federal government, in the public domain. Citing the report is still good practice.
+- **Japan** (e-Stat): free to use, including commercially, under the [e-Stat terms of use](https://www.e-stat.go.jp/terms-of-use), which ask for the source. 出典：文部科学省「学校保健統計調査」、厚生労働省「国民健康・栄養調査」（政府統計の総合窓口(e-Stat)、https://www.e-stat.go.jp/）を加工して作成。
+- The CSV layout and this README: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit "Heights Compared (heightscompared.com)".
+
+"Edited" here means only that the numbers were selected and retyped into CSV; no value was changed.
