@@ -1,0 +1,38 @@
+{
+  "title": "Height data: average height by country, US height and body percentiles, and child growth (CSV with sources)",
+  "upload_type": "dataset",
+  "description": "<p>Clean CSV copies of public height datasets, each with the exact source table it was read from. All heights are in centimetres. The numbers are the original researchers' values, re-typed into CSV; nothing is estimated or modelled.</p><ul><li><b>Average height by country, 2019</b> (200 countries and territories, plus world and 9 regions): mean height at age 19 with 95% uncertainty intervals, from NCD-RisC, <i>Lancet</i> 2020.</li><li><b>Height by year of birth, 1896–1996</b>: mean adult height at 18 by country, from NCD-RisC, <i>eLife</i> 2016.</li><li><b>US adults 20+, 2015–2018</b>: height, weight, BMI and waist percentiles (5th to 95th) by sex and age group, from CDC NCHS (Fryar et al. 2021, NHANES).</li><li><b>Children 2–20</b>: CDC stature-for-age LMS parameters (2000 CDC Growth Charts).</li><li><b>Japan 2019</b>: mean and SD of height by age, from MEXT School Health Statistics and MHLW National Health and Nutrition Survey.</li></ul><p>These files are the data behind <a href=\"https://heightscompared.com/\">Heights Compared</a>, a free height comparison site. They are used on the <a href=\"https://heightscompared.com/height-percentile\">height percentile calculator</a>, <a href=\"https://heightscompared.com/average-height\">average height by country</a> and <a href=\"https://heightscompared.com/child-height-percentile\">child height percentile</a> pages. How each number is used is described on the <a href=\"https://heightscompared.com/methodology\">methodology page</a>.</p><p>Please cite the original source listed for each file in the README. NCD-RisC papers are CC BY 4.0; CDC/NCHS data are in the US public domain; e-Stat data are used under the e-Stat terms of use.</p>",
+  "creators": [
+    {
+      "name": "Hsu, Heaton",
+      "affiliation": "Heights Compared"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "human height",
+    "anthropometry",
+    "height percentiles",
+    "NHANES",
+    "NCD-RisC",
+    "growth charts",
+    "average height by country"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://heightscompared.com/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1016/S0140-6736(20)31859-6",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.7554/eLife.13410",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article"
+    }
+  ]
+}
