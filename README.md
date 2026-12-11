@@ -1,5 +1,7 @@
 # Height data: average height by country, US height and body percentiles, child growth
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089759.svg)](https://doi.org/10.5281/zenodo.25089759)
+
 Clean CSV copies of the public height datasets behind [Heights Compared](https://heightscompared.com), a free height comparison site. Each file below says where the numbers come from, which table they were read from, and which page on the site uses them. All heights are in centimetres.
 
 These are the original researchers' numbers, re-typed into CSV for easier use. Nothing is estimated or modelled by us. If you use them, please cite the original source listed for each file.
@@ -55,6 +57,14 @@ These are the original researchers' numbers, re-typed into CSV for easier use. N
 - Means and percentiles come from measured heights in all of these sources, not self-reported ones.
 - Country rows are sorted alphabetically, not by height. The region file lists the world first, then the regions in the order NCD-RisC gives them.
 - Found a typo against the original table? Open an issue with the table and row.
+
+## How to cite
+
+Cite the original source of each file (listed above). If you also want to cite this CSV collection:
+
+> Hsu, H. (2026). *Height data: average height by country, US height and body percentiles, and child growth (CSV with sources)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25089759
+
+This DOI always points to the latest version. Each release also has its own DOI on [Zenodo](https://doi.org/10.5281/zenodo.25089759) (v1.0.0: [10.5281/zenodo.25089760](https://doi.org/10.5281/zenodo.25089760)).
 
 ## License and terms of the sources
 
